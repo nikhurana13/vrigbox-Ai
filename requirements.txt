@@ -1,0 +1,13 @@
+# Core
+streamlit>=1.35.0
+Pillow>=10.0.0
+numpy>=1.24.0
+torch>=2.0.0
+transformers>=4.40.0
+requests>=2.31.0
+
+# Optional: accelerated inference
+# accelerate>=0.29.0
+
+# For testing
+pytest>=7.4.0
